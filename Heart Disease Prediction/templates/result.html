@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prediction Results</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>Prediction Results</h1>
+            <p>Here are the estimated risks based on the input data.</p>
+        </div>
+
+        <div class="results">
+            <h2>Heart Failure Risk</h2>
+            <p class="risk-value">{{ hf_risk|round(2) }}%</p>
+
+            <h2>Stroke Risk</h2>
+            <p class="risk-value">{{ stroke_risk|round(2) }}%</p>
+        </div>
+
+        <div class="advice">
+            <h3>Health Recommendations</h3>
+            {% if hf_risk > 50 or stroke_risk > 50 %}
+                <p style="color: red;">Your estimated risk is high. Please consult a doctor for further evaluation.</p>
+            {% else %}
+                <p style="color: green;">Your estimated risk is moderate or low. Maintain a healthy lifestyle.</p>
+            {% endif %}
+        </div>
+
+        <a href="/" class="button">Go Back</a>
+    </div>
+</body>
+</html>

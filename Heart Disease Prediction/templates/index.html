@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Patient Details Form</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>Patient Details</h1>
+            <p>Record of a patient's medical details</p>
+        </div>
+
+        <form action="/predict" method="POST" enctype="multipart/form-data">
+
+            <div class="section">
+                <h2>Patient Information</h2>
+                <input type="number" name="Age" placeholder="Age" required><br>
+                <select name="Gender" required>
+                    <option value="">Gender</option>
+                    <option value="1">Male</option>
+                    <option value="0">Female</option>
+                </select><br>
+                <input type="number" name="BMI" placeholder="BMI" step="0.1" required><br>
+            </div>
+
+            <div class="section">
+                <h2>Lifestyle</h2>
+                <select name="Smoking_Status">
+                    <option value="">Smoking Status</option>
+                    <option value="0">Non-Smoker</option>
+                    <option value="1">Former Smoker</option>
+                    <option value="2">Current Smoker</option>
+                </select><br>
+                <select name="Alcohol_Consumption">
+                    <option value="">Alcohol Consumption</option>
+                    <option value="0">No</option>
+                    <option value="1">Yes</option>
+                    
+                </select><br>
+                <select name="Physical_Activity">
+                    <option value="">Physical Activity</option>
+                    <option value="0">None</option>
+                    <option value="1">Low</option>
+                    <option value="2">Moderate</option>
+                    <option value="3">High</option>
+                </select><br>
+            </div>
+
+            <div class="section">
+                <h2>Medical History</h2>
+                <input type="number" name="Hypertension" placeholder="Hypertension (1 for Yes, 0 for No)"><br>
+                <input type="number" name="Diabetes" placeholder="Diabetes (1 for Yes, 0 for No)"><br>
+                <input type="number" name="Family_History" placeholder="Family History (1 for Yes, 0 for No)"><br>
+            </div>
+
+            <div class="section">
+                <h2>Vitals</h2>
+                <input type="number" name="Systolic_BP" placeholder="Systolic BP"><br>
+                <input type="number" name="Diastolic_BP" placeholder="Diastolic BP"><br>
+                <input type="number" name="LDL_Cholesterol" placeholder="LDL Cholesterol"><br>
+                <input type="number" name="HDL_Cholesterol" placeholder="HDL Cholesterol"><br>
+                <input type="number" name="Total_Cholesterol" placeholder="Total Cholesterol"><br>
+                <input type="number" name="Fasting_Blood_Glucose" placeholder="Fasting Blood Glucose"><br>
+                <input type="number" name="HbA1c" placeholder="HbA1c" step="0.1" required><br>
+                <input type="number" name="Serum_Creatinine" placeholder="Serum Creatinine" step="0.1" required><br>
+            </div>
+
+            <div class="section">
+                <h2>Tests</h2>
+                <select name="ECG_Findings">
+                    <option value="">ECG Findings</option>
+                    <option value="0">Normal</option>
+                    <option value="1">Abnormal</option>
+                </select><br>
+                <input type="number" name="Atrial_Fibrillation" placeholder="Atrial Fibrillation (1 for Yes, 0 for No)"><br>
+                <input type="number" name="Carotid_Artery_Stenosis" placeholder="Carotid Artery Stenosis (1 for Yes, 0 for No)"><br>
+                <input type="number" name="Ejection_Fraction" placeholder="Ejection Fraction"><br>
+                <input type="number" name="BNP_Levels" placeholder="BNP Levels"><br>
+            </div>
+
+            <div class="section">
+                <h2>Symptoms</h2>
+                <input type="number" name="Shortness_of_Breath" placeholder="Shortness of Breath (1 for Yes, 0 for No)"><br>
+                <input type="number" name="Swelling_in_Legs" placeholder="Swelling in Legs (1 for Yes, 0 for No)"><br>
+                <input type="number" name="Fatigue" placeholder="Fatigue (1 for Yes, 0 for No)"><br>
+                <input type="number" name="Severe_Headache" placeholder="Severe Headache (1 for Yes, 0 for No)"><br>
+                <input type="number" name="Sudden_Weakness" placeholder="Sudden Weakness (1 for Yes, 0 for No)"><br>
+                <input type="number" name="Difficulty_Speaking" placeholder="Difficulty Speaking (1 for Yes, 0 for No)"><br>
+                <input type="number" name="Vision_Problems" placeholder="Vision Problems (1 for Yes, 0 for No)"><br>
+                <input type="number" name="Loss_of_Balance" placeholder="Loss of Balance (1 for Yes, 0 for No)"><br>
+            </div>
+
+            <button type="submit">Submit</button>
+        </form>
+    </div>
+</body>
+</html>
+

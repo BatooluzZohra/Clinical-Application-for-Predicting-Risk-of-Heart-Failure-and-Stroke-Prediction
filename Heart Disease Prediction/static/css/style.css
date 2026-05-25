@@ -1,0 +1,105 @@
+
+/* Basic styling - customize as needed */
+body {
+    font-family: sans-serif;
+    background-color: #f4f4f4;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+
+    font-family: sans-serif;
+    /* Add background image */
+    background-image: url("https://media.istockphoto.com/id/993270676/vector/pulse-line-on-blue.jpg?s=612x612&w=0&k=20&c=41vdLNIdNuUkEWRyHCdpunkTgJp3G8tgEkhxG5cw04o="); /* Replace with your image URL */
+    background-size: cover; /* or contain, depending on your preference */
+    background-repeat: no-repeat;
+    background-attachment: fixed; /* Optional: Keeps the background fixed while scrolling */
+    color: #333; /* Adjust text color for better contrast if needed */
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.container {
+    background-color: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    width: 80%;
+    max-width: 900px;
+}
+
+.header {
+    background-color: #e0f2f7; /* Light blue header */
+    padding: 10px;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.header h1 {
+    color: #0077c0; /* Darker blue for the title */
+}
+
+.section {
+    margin-bottom: 20px;
+    border-bottom: 1px solid #ddd;
+    padding-bottom: 10px;
+}
+
+.section h2 {
+    margin-top: 0;
+    color: #333;
+}
+
+input[type="number"],
+select,
+textarea {
+    width: calc(100% - 10px); /* Two inputs per row */
+    padding: 8px;
+    margin-bottom: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box;
+}
+
+textarea {
+    width: calc(100% - 10px); /* Textarea takes full width */
+    height: 100px;
+}
+
+label {
+    display: block;
+    margin-bottom: 5px;
+}
+
+input[type="checkbox"] {
+    margin-right: 5px;
+    vertical-align: middle; /* Align checkbox with label text */
+}
+
+button[type="submit"] {
+    background-color: #0077c0;
+    color: white;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+button[type="submit"]:hover {
+    background-color: #005fa3;
+}
+
+/* Responsive adjustments */
+@media (max-width: 600px) {
+    input[type="number"],
+    select,
+    textarea {
+        width: calc(100% - 10px); /* Stack inputs on smaller screens */
+    }
+}
